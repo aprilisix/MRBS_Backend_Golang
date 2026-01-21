@@ -1,0 +1,22 @@
+# Go
+/bin/
+/pkg/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go test
+*.test
+
+# Go workspace
+go.work
+go.work.sum
+
+# Env
+.env
+
+# IDE
+.vscode/
+.idea/
